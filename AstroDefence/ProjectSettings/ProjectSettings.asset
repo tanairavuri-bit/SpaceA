@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 26
+  productGUID: 11111111111111111111111111111111
+  AndroidProfiler: 0
+  defaultScreenWidth: 1920
+  defaultScreenHeight: 1080
+  defaultScreenWidthWeb: 1920
+  defaultScreenHeightWeb: 1080
+  m_StereoRenderingPath: 0
+  defaultIsNativeResolution: 1
+  runInBackground: 1
+  resizableWindow: 0
+  fullScreenMode: 1
+  standalone: 1
+  companyName: Starforge Studio
+  productName: Asteroid Defence - Keyboard Warfare
+  applicationIdentifier:
+    Standalone: com.starforge.asteroiddefence.keyboardwarfare
+  bundleVersion: 1.0
+  scriptingRuntimeVersion: 1
+  apiCompatibilityLevelPerPlatform:
+    Standalone: 6
+  activeInputHandler: 2
+  scriptingBackend:
+    Standalone: 0
+  il2cppCompilerConfiguration: {}
+  managedStrippingLevel: {}
+  platformArchitecture:
+    Standalone: 0
+  usePlayerLog: 1
